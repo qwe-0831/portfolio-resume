@@ -74,3 +74,9 @@ html{scroll-behavior:auto}
 .dots button::before{content:"";width:12px;height:12px;border-radius:50%;border:2px solid #fff;box-sizing:border-box}
 .dots button[aria-current=true]::before{background:#fff}
 @media(max-width:860px){.dots{display:none}}
+
+.top .band{flex:0 0 auto;min-height:260px}
+.top .band .c{flex:none;min-height:260px}
+.top .band h1{font-size:clamp(48px,7.5vw,100px)}
+.top .shape{transform:scale(.8);transform-origin:top right}
+.top .feat{margin:0;padding:36px 32px 40px;flex:1;align-content:center}
