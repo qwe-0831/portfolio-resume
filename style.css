@@ -161,3 +161,28 @@ html{scroll-behavior:auto}
 @media(max-width:1100px){.art{display:none}}
 @media(prefers-reduced-motion:reduce){.art.l,.art.b{transform:none}.blk,.blk .d span,.blk .mk.o,.art{transition-duration:.01s;transition-delay:0s}}
 .blk{overflow:hidden}
+
+/* Landing: blue halftone behind the headline */
+.halftone{position:absolute;left:0;top:0;width:min(600px,42vw);height:auto;pointer-events:none;z-index:0}
+@media(max-width:860px){.halftone{display:none}}
+
+/* Amazon Personalization + Union Pacific blocks: hover state */
+.mk.x::before,.mk.x::after,.mk.n{transition:background-color .4s ease}
+.blk.blue:hover,.blk.blue:focus-visible{background-color:#E4E9FF}
+.blk.blue:hover .d span,.blk.blue:focus-visible .d span{color:var(--blue)}
+.blk.blue:hover .mk.x::before,.blk.blue:hover .mk.x::after,.blk.blue:focus-visible .mk.x::before,.blk.blue:focus-visible .mk.x::after{background-color:var(--blue)}
+.art.u{right:50px;top:11px;width:187px;height:278px;transform:translateY(56px)}
+.ov{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .5s ease,mask-position .55s cubic-bezier(.2,.7,.2,1),-webkit-mask-position .55s cubic-bezier(.2,.7,.2,1);-webkit-mask:url(assets/unboxing.png) calc(100% - 237px) 67px/187px 278px no-repeat;mask:url(assets/unboxing.png) calc(100% - 237px) 67px/187px 278px no-repeat}
+.ov .d{color:var(--paper)}
+.blk.blue:hover .art,.blk.blue:focus-visible .art{opacity:1;transform:none}
+.blk.blue:hover .ov,.blk.blue:focus-visible .ov{opacity:1;-webkit-mask-position:calc(100% - 237px) 11px;mask-position:calc(100% - 237px) 11px}
+.blk.yel:hover,.blk.yel:focus-visible{background-color:#FEF3D3}
+.blk.yel:hover .d span,.blk.yel:focus-visible .d span{color:var(--yellow)}
+.blk.yel:hover .mk.n,.blk.yel:focus-visible .mk.n{background-color:var(--yellow)}
+.art.t{right:20px;bottom:12px;width:146px;height:200px;transform:translateY(56px)}
+.blk.yel:hover .art,.blk.yel:focus-visible .art{opacity:1;transform:none}
+.rail{position:absolute;left:-15.67px;top:-17px;width:231px;height:202px;overflow:visible;pointer-events:none;clip-path:inset(-20px 231px -20px -20px);transition:clip-path .9s cubic-bezier(.4,.1,.2,1)}
+.blk.yel:hover .rail,.blk.yel:focus-visible .rail{clip-path:inset(-20px -20px -20px -20px)}
+@media(max-width:1100px){.ov,.rail{display:none}}
+@media(prefers-reduced-motion:reduce){.art.u,.art.t{transform:none}.rail,.ov{transition-duration:.01s}}
+.landing main>.c{width:100%}
