@@ -66,3 +66,5 @@ html{scroll-snap-type:y mandatory;scroll-behavior:auto}
 .top .band .c{flex:1}
 .feat.snap{margin:0;padding:48px 32px;align-content:center}
 @media(max-width:860px){html{scroll-snap-type:none}.companies{display:block;padding:48px 0}}
+
+#detail .top>.c:first-child{padding-top:26px}
