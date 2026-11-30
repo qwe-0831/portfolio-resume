@@ -200,3 +200,17 @@ html{scroll-behavior:auto}
 .blk.blue:hover .st,.blk.blue:focus-visible .st{animation:ub-star 3.4s cubic-bezier(.2,.7,.2,1) var(--dl) infinite backwards}
 .blk.blue:hover .ray,.blk.blue:focus-visible .ray{animation:ub-ray 2.2s ease-out .3s infinite backwards}
 @media(prefers-reduced-motion:reduce){.blk.blue:hover .st,.blk.blue:hover .ray,.blk.blue:focus-visible .st,.blk.blue:focus-visible .ray{animation:none}}
+
+/* Landing: scale with viewport height so the whole page fits one screen */
+@media(min-width:861px){
+.landing{--A:calc(100svh - 78px)}
+.landing .hero{margin-top:calc(var(--A)*.0292)}
+.landing h1.d{font-size:min(12vw,calc(var(--A)*.1825),150px)}
+.landing .lede{font-size:clamp(18px,min(2.6vw,calc(var(--A)*.0365)),30px);margin-top:calc(var(--A)*.0389);max-width:min(540px,100%)}
+.landing .photo{height:clamp(200px,calc(var(--A)*.523),430px)}
+.landing .two{margin-top:calc(var(--A)*.068)}
+.landing .two>div{padding-top:calc(var(--A)*.0195)}
+.landing h2.d{font-size:clamp(30px,calc(var(--A)*.0535),44px);margin-bottom:calc(var(--A)*.0219)}
+.landing .two p{font-size:clamp(14px,calc(var(--A)*.0207),17px)}
+.landing main{padding-bottom:calc(var(--A)*.0389)}
+}
