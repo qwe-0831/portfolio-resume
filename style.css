@@ -160,3 +160,4 @@ html{scroll-behavior:auto}
 .blk.red:hover .art,.blk.red:focus-visible .art{opacity:1;transform:none}
 @media(max-width:1100px){.art{display:none}}
 @media(prefers-reduced-motion:reduce){.art.l,.art.b{transform:none}.blk,.blk .d span,.blk .mk.o,.art{transition-duration:.01s;transition-delay:0s}}
+.blk{overflow:hidden}
