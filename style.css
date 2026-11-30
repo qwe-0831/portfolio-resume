@@ -83,7 +83,7 @@ html{scroll-behavior:auto}
 
 /* landing: anteater and ants */
 .landing{position:relative;overflow:hidden}
-.critters{position:absolute;right:-18.5vw;bottom:-2.6vw;width:48.3vw;pointer-events:none;z-index:2}
+.critters{position:absolute;right:-24.1vw;bottom:-6.8vw;width:48.3vw;pointer-events:none;z-index:2}
 .critters .eater{display:block;width:100%;height:auto}
 .critters .ants{position:absolute;left:24.3%;bottom:100%;margin-bottom:-.15vw;width:33.5%;aspect-ratio:233/255;object-fit:cover;object-position:top}
 @media(max-width:860px){.critters{display:none}}
