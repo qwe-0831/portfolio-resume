@@ -54,8 +54,8 @@ h2.d{font-size:44px;margin-bottom:18px}
 .did li{padding:16px 0;border-bottom:1px solid var(--ink);font-size:19px}
 @media(max-width:860px){.hero,.two,.blocks,.feat{grid-template-columns:1fr}.dot{right:-10px}.shape{display:none}.bar nav a{margin:0 18px 0 0}}
 
-html{scroll-snap-type:y mandatory;scroll-behavior:auto}
-.snap{min-height:100vh;min-height:100svh;scroll-snap-align:start;scroll-snap-stop:always}
+html{scroll-behavior:auto}
+.snap{min-height:100vh;min-height:100svh;}
 .landing{display:flex;flex-direction:column}
 .landing main{flex:1;display:flex;flex-direction:column;justify-content:center;padding-bottom:32px}
 .landing .two{margin-top:56px}
@@ -65,6 +65,12 @@ html{scroll-snap-type:y mandatory;scroll-behavior:auto}
 .top .band{flex:1;display:flex;flex-direction:column}
 .top .band .c{flex:1}
 .feat.snap{margin:0;padding:48px 32px;align-content:center}
-@media(max-width:860px){html{scroll-snap-type:none}.companies{display:block;padding:48px 0}}
+@media(max-width:860px){.companies{display:block;padding:48px 0}}
 
 #detail .top>.c:first-child{padding-top:26px}
+
+.dots{position:fixed;right:18px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:6px;z-index:10;mix-blend-mode:difference}
+.dots button{width:22px;height:22px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+.dots button::before{content:"";width:12px;height:12px;border-radius:50%;border:2px solid #fff;box-sizing:border-box}
+.dots button[aria-current=true]::before{background:#fff}
+@media(max-width:860px){.dots{display:none}}
