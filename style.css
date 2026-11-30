@@ -213,4 +213,5 @@ html{scroll-behavior:auto}
 .landing h2.d{font-size:clamp(30px,calc(var(--A)*.0535),44px);margin-bottom:calc(var(--A)*.0219)}
 .landing .two p{font-size:clamp(14px,calc(var(--A)*.0207),17px)}
 .landing main{padding-bottom:calc(var(--A)*.0389)}
+.critters{--cw:min(48.3vw,calc(var(--A)*.76));width:var(--cw);right:calc(var(--cw)*-.47);bottom:calc(var(--cw)*-.06)}
 }
