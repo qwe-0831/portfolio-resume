@@ -249,15 +249,17 @@ html{scroll-behavior:auto}
 .sh.bars{width:60px;height:50px;background:repeating-linear-gradient(90deg,var(--ink) 0 8px,transparent 8px 16px)}
 .sh.sq{width:50px;height:50px;background:var(--blue)}
 .sh.dia{width:44px;height:44px;background:var(--red);transform:translate(-50%,-50%) rotate(45deg)}
-.hv-p{display:none;position:absolute;left:16px;top:56px;z-index:30;width:min(600px,calc(100vw - 64px));background:#fff;color:var(--ink);border:2px solid var(--ink);box-shadow:8px 8px 0 var(--ink);padding:16px;flex-direction:column;gap:14px}
+.hv-p{display:none;position:absolute;left:calc(100% + 16px);bottom:0;z-index:30;width:calc(200% + 16px);background:#fff;color:var(--ink);border:2px solid var(--ink);box-shadow:8px 8px 0 var(--ink);padding:16px;flex-direction:column;gap:14px}
 @media(hover:hover){.pj-card:has(.hv-t:hover) .hv-p,.hv-p:hover{display:flex}}
 .pj-card.open .hv-p{display:flex}
+.hv-p::before{content:"";position:absolute;left:-18px;top:0;bottom:0;width:18px}
+.hv-p.pb{width:100%}
 .hv-k{color:var(--red)}
 .hv-t2{font-size:30px;margin-top:4px}
 .hv-b{display:flex;gap:22px;align-items:flex-start}
 .hv-p.pb .hv-b{flex-direction:column;align-items:stretch;gap:14px}
 .hv-n{display:flex;flex-direction:column;gap:18px;flex:1;padding-top:6px}
-.hv-p.pb .hv-n{flex-direction:row;gap:24px;padding-top:0}
+.hv-p.pb .hv-n{flex-direction:column;gap:14px;padding-top:0}
 .nt{display:flex;gap:10px;flex:1}
 .nt .n{flex:none;background:var(--red);color:#fff;width:22px;height:22px;display:flex;align-items:center;justify-content:center;font-size:12px}
 .nt .d{font-size:19px;letter-spacing:-.01em;line-height:1.05}
@@ -272,11 +274,11 @@ html{scroll-behavior:auto}
 @media(max-width:860px){
  .pj{padding:28px 20px 40px;--th:190px}
  .pj-g{grid-template-columns:1fr}
- .hv-p{position:static;width:auto;box-shadow:none;margin-top:4px}
+ .hv-p,.hv-p.pb{position:static;width:auto;box-shadow:none;margin-top:4px}
+ .hv-p::before{display:none}
  .hv-b,.hv-p.pb .hv-n{flex-direction:column}
  .shot{width:100%;max-width:300px}
  .shot.wide{max-width:none}
 }
 @media(max-width:860px) and (hover:hover){.pj-card:has(.hv-t:hover) .hv-p{display:flex}}
-@media(min-width:861px) and (max-height:880px){.hv-p{top:auto;bottom:-16px}}
 @media(min-width:861px) and (max-height:800px){.tile{padding:10px;min-height:126px}.tile .a{margin-bottom:8px;min-height:30px}.pj{padding-top:20px;padding-bottom:12px}.pj-h h2{font-size:38px}}
